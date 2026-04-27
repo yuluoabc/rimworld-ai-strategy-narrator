@@ -1,0 +1,100 @@
+2026-04-27 08:54:36,037 - agent - ERROR - prompt_loader.py:15 - [load_system_prompts]解析系统提示词出错, [Errno 2] No such file or directory: 'D:\\code\\agentproject\\prompts/main_prompt.txt'
+2026-04-27 08:54:51,254 - agent - ERROR - prompt_loader.py:15 - [load_system_prompts]解析系统提示词出错, [Errno 2] No such file or directory: 'D:\\code\\agentproject\\prompts/main_prompt.txt.txt'
+2026-04-27 09:25:05,514 - agent - INFO - vector_store.py:97 - [加载知识库]D:\code\agentproject\data\世界生成.txt 内容加载成功
+2026-04-27 09:25:05,515 - agent - INFO - vector_store.py:75 - [加载知识库]D:\code\agentproject\data\入门攻略问答.txt内容已经存在知识库内，跳过
+2026-04-27 09:25:08,343 - agent - INFO - vector_store.py:97 - [加载知识库]D:\code\agentproject\data\战斗.txt 内容加载成功
+2026-04-27 09:25:10,673 - agent - INFO - vector_store.py:97 - [加载知识库]D:\code\agentproject\data\掩体机制.txt 内容加载成功
+2026-04-27 09:25:15,822 - agent - INFO - vector_store.py:97 - [加载知识库]D:\code\agentproject\data\时间机制.txt 内容加载成功
+2026-04-27 09:25:17,008 - agent - INFO - vector_store.py:97 - [加载知识库]D:\code\agentproject\data\灭火.txt 内容加载成功
+2026-04-27 09:25:19,613 - agent - INFO - vector_store.py:97 - [加载知识库]D:\code\agentproject\data\生物群系.txt 内容加载成功
+2026-04-27 09:25:23,287 - agent - INFO - vector_store.py:97 - [加载知识库]D:\code\agentproject\data\研究.txt 内容加载成功
+2026-04-27 09:25:35,861 - agent - INFO - vector_store.py:97 - [加载知识库]D:\code\agentproject\data\科技.txt 内容加载成功
+2026-04-27 09:25:39,998 - agent - INFO - vector_store.py:97 - [加载知识库]D:\code\agentproject\data\贸易.txt 内容加载成功
+2026-04-27 10:34:26,758 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-27 10:34:26,758 - agent - DEBUG - middleware.py:41 - [log_before_model]HumanMessage | 在我当前存档遇到的事件的情况下，我该如何解决敌人并且将受伤小人治好,我该如何筹备过几天的安排
+2026-04-27 10:34:30,831 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: get_current_event
+2026-04-27 10:34:30,831 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'story': 'current'}
+2026-04-27 10:34:30,832 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_event调用成功
+2026-04-27 10:34:30,833 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-27 10:34:30,833 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 当前存档current正在经历袭击事件和枯萎病事件
+2026-04-27 10:34:37,426 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-04-27 10:34:37,427 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'query': '环世界 袭击事件 应对策略 防御布局'}
+2026-04-27 10:34:43,115 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-27 10:34:43,117 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-27 10:34:43,117 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 在《环世界》中应对袭击事件，应优先构建防御布局：在外围设置围墙和沙袋掩体，布置远程武器（如重机枪、狙击塔）形成交叉火力；将关键设施置于内层，避免暴露于敌方射程；安排殖民者携带合适武器并分配战斗站位；利用地形优势（如高地、狭窄通道）限制敌人移动路径；提前储备医疗与弹药资源以支撑持久作战。
+2026-04-27 10:34:46,144 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-04-27 10:34:46,145 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'query': '环世界 枯萎病 应对方法 农作物保护'}
+2026-04-27 10:34:50,910 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-27 10:34:50,911 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-27 10:34:50,911 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 在《环世界》中，枯萎病会感染农作物并导致其死亡。应对方法包括：及时移除受感染的植物以防止扩散；使用消毒灯照射田地进行消毒；保持作物间距，避免密集种植；确保田地远离污染源如污水或尸体。这些措施有助于保护农作物免受枯萎病侵害。
+2026-04-27 10:34:53,932 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-04-27 10:34:53,932 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'query': '环世界 治疗受伤殖民者 医疗设施设置'}
+2026-04-27 10:34:59,173 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-27 10:34:59,174 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-27 10:34:59,174 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 在《环世界》中，治疗受伤殖民者需设置医疗设施：建造病床并指定为医疗用途，在房间内放置药物（如草药、抗生素）和医疗设备（如手术台），确保有具备医疗技能的殖民者负责治疗，并将伤员分配至该医疗区。
+2026-04-27 10:35:02,504 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-04-27 10:35:02,505 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'query': '环世界 袭击后恢复 基地重建 资源管理'}
+2026-04-27 10:35:07,041 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-27 10:35:07,042 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有11条消息。
+2026-04-27 10:35:07,042 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 袭击后需优先修复关键设施如电力与防御工事，清理废墟以回收资源；合理分配人力进行重建，确保食物、医疗和武器储备充足；通过贸易或采集补充短缺物资，维持殖民者士气与健康，逐步恢复基地正常运转。
+2026-04-27 10:43:06,397 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-27 10:43:06,397 - agent - DEBUG - middleware.py:41 - [log_before_model]HumanMessage | 在我当前存档遇到的事件的情况下，我该如何解决敌人并且将受伤小人治好,我该如何筹备过几天的安排
+2026-04-27 10:43:09,717 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: get_current_event
+2026-04-27 10:43:09,717 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'story': 'current'}
+2026-04-27 10:43:09,719 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_event调用成功
+2026-04-27 10:43:09,720 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-27 10:43:09,720 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 当前存档current正在经历袭击事件和枯萎病事件
+2026-04-27 10:43:13,103 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: get_current_story
+2026-04-27 10:43:13,103 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'story': 'current'}
+2026-04-27 10:43:13,104 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_story调用成功
+2026-04-27 10:43:13,106 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-27 10:43:13,106 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 当前存档current当前故事剧本为兰迪叙述残暴狂飙难度
+2026-04-27 10:43:17,192 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-04-27 10:43:17,192 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'query': 'RimWorld 残暴狂飙难度 袭击事件应对策略 伤员治疗 枯萎病处理'}
+2026-04-27 10:43:23,155 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-27 10:43:23,157 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-27 10:43:23,157 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 在 RimWorld 残暴狂飙难度下，应对袭击事件需优先确保殖民者安全，利用掩体和远程武器防守，并提前布置陷阱或自动炮塔。伤员治疗应尽快将其移至配备医疗床和药物的医疗区，安排高医疗技能殖民者进行手术与护理，必要时使用止痛药和抗生素。枯萎病需隔离感染者以防传播，及时切除坏死肢体，保持患者营养与休息，并使用草药或抗生素辅助治疗。
+2026-04-27 10:45:50,973 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-27 10:45:50,974 - agent - DEBUG - middleware.py:41 - [log_before_model]HumanMessage | 在我当前存档遇到的事件的情况下，我该如何解决敌人并且将受伤小人治好,我该如何筹备过几天的安排
+2026-04-27 10:45:54,462 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: get_current_event
+2026-04-27 10:45:54,462 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'story': 'current'}
+2026-04-27 10:45:54,463 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_event调用成功
+2026-04-27 10:45:54,465 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-27 10:45:54,466 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 当前存档current正在经历袭击事件和枯萎病事件
+2026-04-27 10:45:58,874 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-04-27 10:45:58,874 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'query': 'RimWorld 应对袭击事件 治疗伤员 枯萎病处理'}
+2026-04-27 10:46:05,610 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-27 10:46:05,613 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-27 10:46:05,614 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 在 RimWorld 中，应对袭击事件需提前布置防御工事、安排武装殖民者并利用掩体；治疗伤员应尽快将其送至配备医疗床和药物的医疗区，由具备医疗技能的殖民者进行治疗；枯萎病可通过移除感染植物、隔离病区及使用消毒措施控制传播。
+2026-04-27 10:47:40,448 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-27 10:47:40,448 - agent - DEBUG - middleware.py:41 - [log_before_model]HumanMessage | 在我当前存档遇到的事件的情况下，我该如何解决敌人并且将受伤小人治好,我该如何筹备过几天的安排
+2026-04-27 10:47:44,537 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: get_current_event
+2026-04-27 10:47:44,538 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'story': 'current'}
+2026-04-27 10:47:44,540 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_event调用成功
+2026-04-27 10:47:44,825 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-27 10:47:44,825 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 当前存档current正在经历袭击事件和枯萎病事件
+2026-04-27 10:47:49,281 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-04-27 10:47:49,282 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'query': '环世界袭击事件应对策略和枯萎病处理方法'}
+2026-04-27 10:47:54,029 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-27 10:48:00,541 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有1条消息。
+2026-04-27 10:48:00,541 - agent - DEBUG - middleware.py:41 - [log_before_model]HumanMessage | 在我当前存档遇到的事件的情况下，我该如何解决敌人并且将受伤小人治好,我该如何筹备过几天的安排
+2026-04-27 10:48:05,327 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: get_current_event
+2026-04-27 10:48:05,327 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'story': 'current'}
+2026-04-27 10:48:05,331 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_event调用成功
+2026-04-27 10:48:05,876 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有3条消息。
+2026-04-27 10:48:05,876 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 当前存档current正在经历袭击事件和枯萎病事件
+2026-04-27 10:48:10,820 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-04-27 10:48:10,820 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'query': '环世界中如何治疗受伤殖民者 医疗设施 医生技能'}
+2026-04-27 10:48:16,702 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-27 10:48:19,853 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有5条消息。
+2026-04-27 10:48:19,853 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 在《环世界》中，治疗受伤殖民者需依赖医疗设施和具备医生技能的殖民者。殖民者受伤后会自动前往医疗床或手术台接受治疗，前提是附近有空闲且具备医生技能的殖民者。医疗床可提升治疗效果和恢复速度，而医生技能等级越高，治疗成功率和效率越高。进行手术等高级医疗操作还需配备药物（如止痛药、抗生素）和相应的医疗设备。
+2026-04-27 10:48:22,348 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-04-27 10:48:22,348 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'query': '环世界中如何应对袭击事件 防御策略 武器配置'}
+2026-04-27 10:48:27,259 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-27 10:48:29,777 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有7条消息。
+2026-04-27 10:48:29,778 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 在《环世界》中应对袭击事件需提前规划防御策略，包括建立围墙和 choke point（狭窄通道）以控制敌人行进路线；配置远程武器如枪械或弩炮，并安排殖民者在掩体后射击；确保电力供应稳定以支持自动炮塔等设备；同时储备医疗物资以处理战斗伤亡。
+2026-04-27 10:48:32,146 - agent - INFO - middleware.py:19 - [tool monitor]执行工具: rag_summarize
+2026-04-27 10:48:32,146 - agent - INFO - middleware.py:20 - [tool monitor]传入参数: {'query': '环世界中如何应对枯萎病事件 农作物保护 食物储备'}
+2026-04-27 10:48:36,367 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-04-27 10:48:38,141 - agent - INFO - middleware.py:39 - [log_before_model]即将调用模型，带有9条消息。
+2026-04-27 10:48:38,142 - agent - DEBUG - middleware.py:41 - [log_before_model]ToolMessage | 在《环世界》中应对枯萎病事件，应提前建立充足的食物储备，并通过建造温室种植农作物以避免受季节和枯萎病影响；同时可使用休耕轮作、覆盖作物或安装温度调节设备来保护露天农田。
